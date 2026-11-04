@@ -1,0 +1,17 @@
+[
+  {
+    "name": "original policy",
+    "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nRemote work requests should be submitted at least 2 days in advance.\nEmployees must have manager approval.",
+    "expected": {"remote_days": 3, "notice_period_days": 2, "manager_approval": true}
+  },
+  {
+    "name": "no approval needed",
+    "document": "Remote Work Policy\n\nEmployees can work remotely up to 2 days per week.\nRemote work requests should be submitted at least 5 days in advance.\nEmployees do not need manager approval.",
+    "expected": {"remote_days": 2, "notice_period_days": 5, "manager_approval": false}
+  },
+  {
+    "name": "numbers as words",
+    "document": "Remote Work Policy\n\nStaff may work from home two days a week.\nGive one week's notice.\nApproval from your manager is required.",
+    "expected": {"remote_days": 2, "notice_period_days": 7, "manager_approval": true}
+  }
+]
