@@ -40,7 +40,7 @@ Extract these details and return them as a single JSON object with exactly these
 - "office_color": the color of the office (text or null)
 - "evidence": an object with the keys "remote_days", "notice_period_days" and
   "manager_approval", each set to the exact sentence copied from the document
-  that supports that value
+  that supports that value (null if the document doesn't say)
 
 Use null when the document does not say.
 Return only the JSON object. Do not include any other text."""

@@ -49,7 +49,7 @@ class Evidence(BaseModel):
     """The exact sentence from the document that supports each value."""
 
     remote_days: str
-    notice_period_days: str
+    notice_period_days: str| None = None
     manager_approval: str
 
 

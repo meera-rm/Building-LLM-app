@@ -13,5 +13,12 @@
     "name": "numbers as words",
     "document": "Remote Work Policy\n\nStaff may work from home two days a week.\nGive one week's notice.\nApproval from your manager is required.",
     "expected": {"remote_days": 2, "notice_period_days": 7, "manager_approval": true}
+  },
+ {
+  "name": "missing notice period",
+  "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nManager approval is required.",
+  "expected": {"remote_days": 3, "manager_approval": true}
   }
 ]
+
+

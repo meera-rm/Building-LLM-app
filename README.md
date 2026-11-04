@@ -29,6 +29,7 @@ DocumentParser/
 ├── parseraddedfeatures.py            # main script: extract and check one document
 ├── evaluate.py                       # scores the pipeline on test_cases.json
 ├── test_cases.json                   # documents with known correct answers
+├── test_grounding.py                 # unit tests for the grounding check (no LLM needed)
 ├── parser.py                         # first version (kept for reference)
 ├── parserwithaddedconstraints.py     # second version (kept for reference)
 ├── docs/
@@ -50,7 +51,7 @@ cd DocumentParser
 
 python -m venv .venv
 source .venv/bin/activate
-pip install openai pydantic
+pip install openai pydantic pytest
 ```
 
 Download a local model with Ollama:
@@ -77,6 +78,12 @@ Score the pipeline on all test cases:
 
 ```bash
 python evaluate.py
+```
+
+Run the unit tests for the grounding check (no model needed):
+
+```bash
+pytest -q test_grounding.py
 ```
 
 See the raw model answers too:
@@ -134,12 +141,12 @@ Experiments run during the build (details in the [build log](docs/LLM_Document_P
 - **Prompt wording changes how the model says "I don't know."** The same missing fact came back as `null` when the prompt allowed it, and as `""` when the prompt demanded text.
 - **Required fields for missing information are risky.** They either crash the pipeline with a `ValidationError` or reward the model for producing something empty or invented that still passes.
 - **Retries need the error in the conversation.** Resending the same prompt with `temperature=0` produces the same wrong answer; the model only corrects itself when it sees its previous answer and the error.
+- **A perfect accuracy score can hide a hallucination.** When a test case's `expected` doesn't cover a field, an invented value in that field is never graded. Grounding checks catch what scoring misses.
 - **Wrong validation rules can push a model into wrong answers.** Retry feedback fixes formatting well, but a rule that contradicts the document can pressure the model into changing a correct value.
 
 ## Next steps
 
 - Grounding checks: ask the model for the supporting sentence for each fact and verify it appears in the document.
-- Evaluation: a test set of documents with known answers to score accuracy and compare models.
 - Compare `qwen2.5:1.5b` and `llama3.2` on the hallucination test (`office_color`).
 
 ## Tech stack

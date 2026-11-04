@@ -39,6 +39,10 @@ This README records how the parser was moved from the class notebook to a local 
    - [Run 8: First evaluation on the real model](#run-8-first-evaluation-on-the-real-model)
    - [Run 9: Debugging the mismatch with `LOG_LEVEL=DEBUG`](#run-9-debugging-the-mismatch-with-log_leveldebug)
    - [Run 10: Prompt fix for units](#run-10-prompt-fix-for-units)
+   - [Run 11: A missing fact, and a misleading 100%](#run-11-a-missing-fact-and-a-misleading-100)
+   - [Trying (and reverting) an optional notice period](#trying-and-reverting-an-optional-notice-period)
+   - [Unit tests for the grounding check](#unit-tests-for-the-grounding-check-test_groundingpy)
+   - [Run 12: Final verification after the revert](#run-12-final-verification-after-the-revert)
    - [Summary of stage 3](#summary-of-stage-3)
 
 ---
@@ -1283,6 +1287,165 @@ Grounding warnings: 2
 
 ---
 
+### Run 11: A missing fact, and a misleading 100%
+
+**Change**
+
+Added a fourth test case where the document says nothing about notice:
+
+```json
+{
+  "name": "missing notice period",
+  "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nManager approval is required.",
+  "expected": {"remote_days": 3, "manager_approval": true}
+}
+```
+
+**Output**
+
+```
+python evaluate.py
+2026-11-04 12:07:50,367 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:51,540 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:07:51,540 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:52,147 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:07:52,147 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:52,702 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 12:07:52,702 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+[numbers as words] GROUNDING remote_days: value 2 not in its quote (check manually)
+[numbers as words] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+2026-11-04 12:07:52,702 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:53,252 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+[missing notice period] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+
+Model: qwen2.5:1.5b-instruct-q4_K_M
+Cases: 4 (failed to extract: 0)
+Field accuracy: 11/11 = 100%
+Grounding warnings: 3
+```
+
+**Explanation**
+
+- **The model invented a value.** The document never mentions notice, but the model returned `notice_period_days: 0`. That is a hallucination: "0" means "no notice needed", which the document doesn't say either.
+- **The schema forced it.** `notice_period_days` is a required `int`, so `null` would fail validation. With no honest option, the model made one up. This is the same lesson as `office_color` in Run 4.
+- **Accuracy still showed 100%.** `expected` for this case lists only `remote_days` and `manager_approval`, and `evaluate.py` only scores fields listed in `expected`. Nothing graded the invented `0`.
+- **Grounding caught what scoring missed.** The warning "value 0 not in its quote" flagged it. However, the quote-existence check **passed**, meaning the model quoted a real sentence from the document to "support" a notice period that isn't there. This is the wrong-sentence gap described in the grounding tests below.
+
+**Lesson:** a perfect accuracy score only covers what the test set checks. Grounding checks are the safety net for everything else.
+
+---
+
+### Trying (and reverting) an optional notice period
+
+**What was tried**
+
+Allow the honest answer, "the document doesn't say":
+
+```python
+# schemas.py
+notice_period_days: int | None = Field(default=None, ge=0, le=30)
+```
+
+```
+# extractor.py prompt
+... (convert weeks to days: 1 week = 7 days)(number, or null if the document doesn't say)
+```
+
+```json
+"expected": {"remote_days": 3, "notice_period_days": null, "manager_approval": true}
+```
+
+**Why it needed more changes than expected**
+
+Making one field optional rippled through the pipeline:
+
+| Part | Problem once the value can be null | Change made |
+|---|---|---|
+| `Evidence` | the quote was still a required `str`, so an honest "no value, no quote" answer failed validation | `notice_period_days: str \| None = None` |
+| `check_grounding` | `_norm(None)` raises `AttributeError` | skip `None`; flag "value with no quote" and "quote with no value" |
+| Evidence prompt | the model only knew the value could be null, not the quote | "(null if the document doesn't say)" |
+| `pull_number` | text like "not specified" failed validation | return `None` when no number is found |
+
+**Decision: reverted**
+
+`notice_period_days` went back to a required `int`, the "or null" wording was removed from its prompt line (the unit conversion stays), and `"notice_period_days": null` was removed from the test case's `expected`. The case stays in the test set: it can't be scored on notice, but it still tests whether grounding catches an invented value.
+
+The supporting changes stay because they are harmless with the required field: `Evidence.notice_period_days` is optional, `check_grounding` handles `None`, and the evidence prompt allows null quotes. Two unit tests that built answers with `notice_period_days=None` were deleted, since that value is no longer valid.
+
+---
+
+### Unit tests for the grounding check (`test_grounding.py`)
+
+`check_grounding` can be tested **without the LLM**: each test builds the model's answer by hand, including deliberately bad answers, and checks what gets flagged. The tests are fast, free, and give the same result on every run.
+
+| Test | Fake answer | Expected result |
+|---|---|---|
+| `test_correct_answer_has_no_problems` | real quotes, correct values | no problems |
+| `test_quote_with_different_case_spacing_and_no_period_passes` | lowercase, extra spaces, no period | no problems |
+| `test_invented_quote_is_flagged` | "Requests need 5 days notice." | quote not found |
+| `test_wrong_value_with_real_quote_is_flagged` | `remote_days=3` with the real "2 days" quote | value not in quote |
+| `test_number_as_word_gives_check_manually_warning` | "two days a week" | "check manually" warning |
+| `test_quote_from_wrong_sentence_is_not_caught` | `manager_approval` backed by the remote-days sentence | **not caught** (known gap) |
+| `test_value_without_quote_is_flagged` | `notice_period_days=0` with no quote | "value 0 has no supporting quote" |
+
+**Output**
+
+```
+pytest -q test_grounding.py
+.......                                                                  [100%]
+7 passed in 0.04s
+```
+
+**The known gap.** `check_grounding` confirms that a quote **exists** in the document, not that it is the **right** sentence for that field. Run 11 showed this happening for real. The test asserts the current behavior, so if the checker is improved later, the test will fail as a reminder to update it.
+
+**Unit tests vs. evaluation**
+
+- `test_grounding.py` tests **our code**: does the checker catch the mistakes we designed?
+- `evaluate.py` tests **the model**: which mistakes does it actually make?
+
+Both are needed.
+
+---
+
+### Run 12: Final verification after the revert
+
+**Output**
+
+```
+pytest -q test_grounding.py
+.......                                                                  [100%]
+7 passed in 0.04s
+
+python evaluate.py
+2026-11-04 12:40:53,291 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:54,448 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:40:54,449 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:55,051 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:40:55,052 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:55,606 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 12:40:55,606 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+[numbers as words] GROUNDING remote_days: value 2 not in its quote (check manually)
+[numbers as words] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+2026-11-04 12:40:55,606 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:56,151 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+[missing notice period] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+
+Model: qwen2.5:1.5b-instruct-q4_K_M
+Cases: 4 (failed to extract: 0)
+Field accuracy: 11/11 = 100%
+Grounding warnings: 3
+```
+
+**Explanation**
+
+- **Unit tests and code agree:** all 7 grounding tests pass with the reverted schema.
+- **Results match Run 11:** with `temperature=0` and the same prompt and schema, the model gives the same answers. The supporting changes (optional evidence quote, `None` handling in `check_grounding`) did not change behavior.
+- **Of the 3 grounding warnings, 2 are expected and 1 is real:**
+  - `numbers as words` (2 warnings): the values are correct, but the quotes use words ("two", "one week") instead of digits.
+  - `missing notice period` (1 warning): a real hallucination, the invented `0`, which accuracy scoring cannot see.
+
+---
+
 ### Summary of stage 3
 
 | Problem | Cause | Fix |
@@ -1295,3 +1458,6 @@ Grounding warnings: 2
 | Correct quotes flagged as missing | exact string matching | normalize case, spacing, trailing period |
 | `httpx2` log lines still shown | library uses a different logger name | quieted `httpx2` / `httpcore2` |
 | "One week's notice" extracted as 1 | model ignored the unit (confirmed in Run 9's raw answer) | prompt states the unit and conversion; accuracy 89% → 100% (Run 10) |
+| Model invented `notice_period_days: 0` for a missing fact | required `int` left no honest answer | grounding flags it; case scored only on stated fields (Run 11) |
+| Accuracy showed 100% despite the invented value | `expected` didn't include the field | documented; grounding is the safety net |
+| Making notice optional broke validation and grounding | evidence quote required, checker crashed on `None` | supporting fixes kept; optional field reverted |
