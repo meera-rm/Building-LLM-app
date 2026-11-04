@@ -6,7 +6,7 @@ A small Python pipeline that reads a company policy document, asks an LLM to ext
 Document → Prompt → LLM API call → JSON response → Pydantic validation → Python object
 ```
 
-Built as part of an AI engineering course (*Week 6 Day 7: Build Your First LLM Application*) and extended into a more robust version with retries, stricter validation, and error handling.
+Built as a learning project to understand how LLM applications work end to end, starting from an AI engineering course exercise  and extending it into a more robust version with retries, stricter validation.
 
 ## Features
 
