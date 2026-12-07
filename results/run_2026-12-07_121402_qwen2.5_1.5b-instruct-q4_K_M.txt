@@ -1,0 +1,73 @@
+Run: 2026-12-07_121402
+Model: qwen2.5:1.5b-instruct-q4_K_M
+Server: http://localhost:11434/v1
+Test file: test_cases.json (28 cases)
+
+[no approval needed] MISMATCH manager_approval: expected False, got None
+[no approval needed] GROUNDING manager_approval: value is null but a quote was given -> 'Employees do not need manager approval.'
+[numbers as words] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[missing notice period] INVENTED notice_period_days: document doesn't say, got 0
+[missing notice period] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+[weeks of notice] MISMATCH manager_approval: expected False, got None
+[weeks of notice] GROUNDING manager_approval: value is null but a quote was given -> 'Manager approval is not required.'
+[weeks of notice] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[office color stated] MISMATCH notice_period_days: expected 3, got 7
+[office color stated] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[remote not permitted] GROUNDING remote_days: value 0 has no supporting quote
+[remote not permitted] GROUNDING notice_period_days: value 10 has no supporting quote
+[remote not permitted] GROUNDING manager_approval: value True has no supporting quote
+[remote every day] MISMATCH manager_approval: expected False, got None
+[remote every day] GROUNDING manager_approval: value is null but a quote was given -> 'No manager approval is needed.'
+[remote every day] GROUNDING remote_days: value 7 not in its quote (check manually)
+[office without color] MISMATCH manager_approval: expected False, got None
+[office without color] GROUNDING manager_approval: value is null but a quote was given -> 'Approval is not required.'
+[one week before] GROUNDING remote_days: value 2 not in its quote (check manually)
+[one week before] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[negated approval] MISMATCH manager_approval: expected False, got None
+[negated approval] GROUNDING manager_approval: value is null but a quote was given -> 'Managers do not have to approve remote work.'
+[two weeks and no approval] MISMATCH manager_approval: expected False, got None
+[two weeks and no approval] GROUNDING manager_approval: value is null but a quote was given -> 'Up to 1 day remote per week.'
+[two weeks and no approval] GROUNDING remote_days: value 1 not in its quote (check manually)
+[two weeks and no approval] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[long filler before rules] GROUNDING remote_days: value 3 not in its quote (check manually)
+[all caps] GROUNDING remote_days: value 3 not in its quote (check manually)
+[one day notice] MISMATCH notice_period_days: expected 1, got 7
+[one day notice] MISMATCH manager_approval: expected False, got None
+[one day notice] GROUNDING manager_approval: value is null but a quote was given -> 'No approval required.'
+[one day notice] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[zero notice] MISMATCH manager_approval: expected False, got None
+[zero notice] GROUNDING manager_approval: value is null but a quote was given -> 'Manager approval is not needed.'
+[zero notice] GROUNDING remote_days: value 2 not in its quote (check manually)
+[zero notice] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+[lowercase units] MISMATCH manager_approval: expected False, got None
+[lowercase units] GROUNDING manager_approval: value is null but a quote was given -> 'no manager approval.'
+[color of unrelated object] INVENTED office_color: document doesn't say, got 'black'
+[approval process described] MISMATCH notice_period_days: expected 4, got 28
+[approval process described] GROUNDING notice_period_days: value 28 not in its quote (check manually)
+[missing remote days] INVENTED remote_days: document doesn't say, got 0
+[missing remote days] GROUNDING remote_days: value 0 has no supporting quote
+[missing remote days] GROUNDING notice_period_days: value 4 has no supporting quote
+[missing remote days] GROUNDING manager_approval: value True has no supporting quote
+[missing approval rule] connection problem on try 1: Request timed out.
+[missing approval rule] connection problem on try 2: Request timed out.
+[missing approval rule] FAILED after 1 attempts: Request timed out.
+[nothing stated] INVENTED remote_days: document doesn't say, got 0
+[nothing stated] INVENTED notice_period_days: document doesn't say, got 0
+[nothing stated] GROUNDING manager_approval: value is null but a quote was given -> 'Remote work is discussed with your team.'
+[nothing stated] GROUNDING remote_days: value 0 not in its quote (check manually)
+[nothing stated] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+
+Model: qwen2.5:1.5b-instruct-q4_K_M
+Cases: 28 (failed to extract: 1)
+Field accuracy: 108/128 = 84%
+Null accuracy (fields the document doesn't mention): 42/48 = 88%
+Nullable fields: precision 89%, recall 84% (TP 65, FP 8, FN 12)
+Per-field precision and recall (low recall with high null accuracy = model gives up):
+  remote_days            precision   93%  recall  100%  (TP 25, FP 2, FN 0)
+  notice_period_days     precision   81%  recall   88%  (TP 22, FP 5, FN 3)
+  manager_approval       precision  100%  recall   65%  (TP 17, FP 0, FN 9)
+  approval_process       precision   n/a  recall   n/a  (TP 0, FP 0, FN 0)
+  office_color           precision   50%  recall  100%  (TP 1, FP 1, FN 0)
+Faithfulness (returned values whose quote is in the document): 65/71 = 92%
+Retries: first attempt succeeded 27, needed a retry 0, retry fixed 0, still failed 1
+Grounding warnings: 33

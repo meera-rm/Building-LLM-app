@@ -42,7 +42,7 @@ for p in problems:
 print("\nExperiment 1: do values follow the new document?")
 print("  remote_days == 2:", policy.remote_days == 2)
 print("  notice_period_days == 5:", policy.notice_period_days == 5)
-print("  manager_approval is False:", policy.manager_approval is False)
+print("  manager_approval state (expect not_required):", policy.approval_state)
 
 print("\nExperiment 2: new field approval_process")
 print("  value:", policy.approval_process)

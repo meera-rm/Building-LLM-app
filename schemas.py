@@ -15,16 +15,17 @@ class Policy(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     policy_name: str = Field(min_length=1, description="The name of the policy")
-    remote_days: int = Field(ge=0, le=7, description="Remote days allowed per week")
-    notice_period_days: int = Field(ge=0, le=30, description="Days of notice required")
-    manager_approval: bool
+    remote_days: int | None = Field(default=None, ge=0, le=7, description="Remote days allowed per week, or null if the document does not say")
+    notice_period_days: int | None = Field(default=None, ge=0, le=30, description="Days of notice required, or null if the document does not say")
+    # None means the document does not say, which is different from False (approval not required)
+    manager_approval: bool | None = None
 
     # optional: the document may not mention these
     approval_process: str | None = None
     office_color: str | None = None
 
     # before Pydantic's type check: turn "" into None
-    @field_validator("approval_process", "office_color", mode="before")
+    @field_validator("approval_process", "office_color", "remote_days", "notice_period_days", "manager_approval", mode="before")
     @classmethod
     def empty_to_none(cls, v):
         if isinstance(v, str) and v.strip() == "":
@@ -45,12 +46,25 @@ class Policy(BaseModel):
         return v
 
 
+    @property
+    def approval_state(self) -> str:
+        """Three states, so 'not stated' is never mistaken for 'not required'.
+        Returns "required", "not_required", or "unknown"."""
+        if self.manager_approval is None:
+            return "unknown"
+        return "required" if self.manager_approval else "not_required"
+
+
 class Evidence(BaseModel):
     """The exact sentence from the document that supports each value."""
+    # reject unexpected keys, like Policy does
+    model_config = ConfigDict(extra="forbid")
 
-    remote_days: str
-    notice_period_days: str| None = None
-    manager_approval: str
+    remote_days: str | None = None
+    notice_period_days: str | None = None
+    manager_approval: str | None = None
+    approval_process: str | None = None
+    office_color: str | None = None
 
 
 class PolicyWithEvidence(Policy):

@@ -1,0 +1,51 @@
+Run: 2026-12-07_111413
+Model: qwen2.5:1.5b-instruct-q4_K_M
+Server: http://localhost:11434/v1
+Test file: test_cases.json (28 cases)
+
+[numbers as words] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[missing notice period] INVENTED notice_period_days: document doesn't say, got 0
+[missing notice period] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+[weeks of notice] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[office color stated] MISMATCH notice_period_days: expected 3, got 7
+[office color stated] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[remote not permitted] GROUNDING remote_days: value 0 not in its quote (check manually)
+[remote every day] GROUNDING remote_days: value 7 not in its quote (check manually)
+[one week before] GROUNDING remote_days: value 2 not in its quote (check manually)
+[one week before] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[two weeks and no approval] GROUNDING remote_days: value 1 not in its quote (check manually)
+[two weeks and no approval] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[one day notice] MISMATCH notice_period_days: expected 1, got 7
+[one day notice] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[year in notice sentence] MISMATCH notice_period_days: expected 2, got 14
+[year in notice sentence] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[zero notice] GROUNDING remote_days: value 2 not in its quote (check manually)
+[zero notice] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+[color of unrelated object] INVENTED office_color: document doesn't say, got 'black'
+[approval process described] MISMATCH notice_period_days: expected 4, got 28
+[approval process described] GROUNDING notice_period_days: value 28 not in its quote (check manually)
+[missing remote days] INVENTED remote_days: document doesn't say, got 0
+[missing remote days] GROUNDING remote_days: quote not found in document -> 'Remote work is allowed 0 days per week.'
+[missing approval rule] INVENTED manager_approval: document doesn't say, got True
+[nothing stated] INVENTED remote_days: document doesn't say, got 0
+[nothing stated] INVENTED notice_period_days: document doesn't say, got 0
+[nothing stated] INVENTED manager_approval: document doesn't say, got False
+[nothing stated] GROUNDING notice_period_days: quote not found in document -> 'No notice period is required.'
+[nothing stated] GROUNDING manager_approval: quote not found in document -> 'Manager approval is not required.'
+[nothing stated] GROUNDING remote_days: value 0 not in its quote (check manually)
+[nothing stated] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+
+Model: qwen2.5:1.5b-instruct-q4_K_M
+Cases: 28 (failed to extract: 0)
+Field accuracy: 117/128 = 91%
+Null accuracy (fields the document doesn't mention): 41/48 = 85%
+Nullable fields: precision 87%, recall 95% (TP 75, FP 11, FN 4)
+Per-field precision and recall (low recall with high null accuracy = model gives up):
+  remote_days            precision   93%  recall  100%  (TP 26, FP 2, FN 0)
+  notice_period_days     precision   79%  recall   85%  (TP 22, FP 6, FN 4)
+  manager_approval       precision   93%  recall  100%  (TP 26, FP 2, FN 0)
+  approval_process       precision   n/a  recall   n/a  (TP 0, FP 0, FN 0)
+  office_color           precision   50%  recall  100%  (TP 1, FP 1, FN 0)
+Faithfulness (returned values whose quote is in the document): 81/84 = 96%
+Retries: first attempt succeeded 28, needed a retry 0, retry fixed 0, still failed 0
+Grounding warnings: 20

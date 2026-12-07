@@ -149,6 +149,10 @@ Experiments run during the build (details in the [build log](docs/LLM_Document_P
 - Grounding checks: ask the model for the supporting sentence for each fact and verify it appears in the document.
 - Compare `qwen2.5:1.5b` and `llama3.2` on the hallucination test (`office_color`).
 
+## Using the result safely
+
+`manager_approval` can be `true`, `false`, or `null`. `null` means the document doesn't say. Code that makes decisions from this result must never treat `null` as permission. Check `policy.approval_state` instead: only `"not_required"` may be approved automatically, and `"unknown"` goes to a person. The approval example is in a separate project, `approval-workflow-example`.
+
 ## Tech stack
 
 Python · OpenAI Python SDK · Pydantic v2 · Ollama · Qwen 2.5

@@ -1,0 +1,32 @@
+Run: 2026-12-07_143741
+Model: qwen2.5:14b
+Server: http://localhost:11434/v1
+Test file: test_cases.json (28 cases)
+
+[numbers as words] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[weeks of notice] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[office color stated] GROUNDING office_color: value green has no supporting quote
+[remote not permitted] GROUNDING remote_days: value 0 not in its quote (check manually)
+[remote every day] MISMATCH remote_days: expected 7, got 5
+[remote every day] GROUNDING remote_days: value 5 not in its quote (check manually)
+[one week before] GROUNDING notice_period_days: value 7 not in its quote (check manually)
+[two weeks and no approval] GROUNDING notice_period_days: value 14 not in its quote (check manually)
+[supervisor sign-off synonym] INVENTED approval_process: document doesn't say, got 'Supervisor sign-off is needed before working remotely.'
+[supervisor sign-off synonym] GROUNDING approval_process: value Supervisor sign-off is needed before working remotely. has no supporting quote
+[zero notice] GROUNDING notice_period_days: value 0 not in its quote (check manually)
+[approval process described] GROUNDING approval_process: value Managers review requests in the HR portal within two business days. has no supporting quote
+
+Model: qwen2.5:14b
+Cases: 28 (failed to extract: 0)
+Field accuracy: 126/128 = 98%
+Null accuracy (fields the document doesn't mention): 47/48 = 98%
+Nullable fields: precision 98%, recall 99% (TP 78, FP 2, FN 1)
+Per-field precision and recall (low recall with high null accuracy = model gives up):
+  remote_days            precision   96%  recall   96%  (TP 25, FP 1, FN 1)
+  notice_period_days     precision  100%  recall  100%  (TP 26, FP 0, FN 0)
+  manager_approval       precision  100%  recall  100%  (TP 26, FP 0, FN 0)
+  approval_process       precision    0%  recall   n/a  (TP 0, FP 1, FN 0)
+  office_color           precision  100%  recall  100%  (TP 1, FP 0, FN 0)
+Faithfulness (returned values whose quote is in the document): 78/81 = 96%
+Retries: first attempt succeeded 28, needed a retry 0, retry fixed 0, still failed 0
+Grounding warnings: 10

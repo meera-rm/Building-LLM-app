@@ -1,0 +1,961 @@
+2026-11-04 11:50:50,606 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:50:52,029 INFO httpx2: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-04 11:50:52,038 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:50:52,038 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:50:52,640 INFO httpx2: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-04 11:50:52,641 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:50:52,641 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:50:53,193 INFO httpx2: HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-04 11:50:53,194 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 11:50:53,195 WARNING evidence: Grounding: notice_period_days: value 1 not in its quote (check manually)
+2026-11-04 11:53:17,632 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:53:18,248 DEBUG extractor: Raw answer:
+{
+  "policy_name": "Remote Work Policy",
+  "remote_days": 3,
+  "notice_period_days": 2,
+  "manager_approval": true,
+  "approval_process": null,
+  "office_color": null,
+  "evidence": {
+    "remote_days": "Employees can work remotely up to 3 days per week.",
+    "notice_period_days": "Remote work requests should be submitted at least 2 days in advance.",
+    "manager_approval": "Employees must have manager approval."
+  }
+}
+2026-11-04 11:53:18,248 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:53:18,248 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:53:18,811 DEBUG extractor: Raw answer:
+{
+  "policy_name": "Remote Work Policy",
+  "remote_days": 2,
+  "notice_period_days": 5,
+  "manager_approval": false,
+  "approval_process": null,
+  "office_color": null,
+  "evidence": {
+    "remote_days": "Employees can work remotely up to 2 days per week.",
+    "notice_period_days": "Remote work requests should be submitted at least 5 days in advance.",
+    "manager_approval": "Employees do not need manager approval."
+  }
+}
+2026-11-04 11:53:18,812 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:53:18,812 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:53:19,329 DEBUG extractor: Raw answer:
+{
+  "policy_name": "Remote Work Policy",
+  "remote_days": 2,
+  "notice_period_days": 1,
+  "manager_approval": true,
+  "approval_process": null,
+  "office_color": null,
+  "evidence": {
+    "remote_days": "Staff may work from home two days a week.",
+    "notice_period_days": "Give one week's notice.",
+    "manager_approval": "Approval from your manager is required."
+  }
+}
+2026-11-04 11:53:19,329 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 11:53:19,329 WARNING evidence: Grounding: notice_period_days: value 1 not in its quote (check manually)
+2026-11-04 11:55:12,469 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:55:13,129 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:55:13,129 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:55:13,732 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:55:13,732 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:55:14,286 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 11:55:14,286 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-11-04 11:55:44,150 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:55:44,790 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:55:44,790 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:55:45,360 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 11:55:45,361 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 11:55:45,881 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 11:55:45,881 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-11-04 12:07:50,367 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:51,540 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:07:51,540 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:52,147 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:07:52,147 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:52,702 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 12:07:52,702 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-11-04 12:07:52,702 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:07:53,252 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-11-04 12:40:53,291 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:54,448 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:40:54,449 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:55,051 INFO evidence: Grounding: all quotes found in the document
+2026-11-04 12:40:55,052 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:55,606 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-11-04 12:40:55,606 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-11-04 12:40:55,606 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-11-04 12:40:56,151 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:09:53,047 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:55,064 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:09:55,064 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:55,711 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:09:55,711 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:56,317 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:09:56,318 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:09:56,318 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:56,917 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:09:56,917 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:57,540 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:09:57,540 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:58,156 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:09:58,156 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:09:58,156 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:58,749 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:09:58,749 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:59,347 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:09:59,347 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:09:59,973 WARNING evidence: Grounding: remote_days: value 4 not in its quote (check manually)
+2026-12-07 11:09:59,973 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:00,590 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:00,591 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:01,191 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:01,191 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:01,821 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:10:01,821 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:01,821 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:02,466 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:02,466 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:03,088 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:03,088 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:03,670 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 11:10:03,670 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:03,671 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:04,266 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:10:04,266 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:10:04,266 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:04,913 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:04,913 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:05,499 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:10:05,499 WARNING evidence: Grounding: notice_period_days: value 5 not in its quote (check manually)
+2026-12-07 11:10:05,499 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:06,112 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:06,112 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:06,718 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:06,718 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:07,399 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:10:07,399 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:08,028 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:10:08,029 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:10:08,029 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:08,635 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:08,635 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:09,361 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:09,362 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:10,182 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:10:10,182 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:10,808 WARNING evidence: Grounding: remote_days: quote not found in document -> 'Remote work is allowed 0 days per week.'
+2026-12-07 11:10:10,808 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:11,418 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:11,418 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:11,994 WARNING evidence: Grounding: notice_period_days: quote not found in document -> 'No notice period is required.'
+2026-12-07 11:10:11,994 WARNING evidence: Grounding: manager_approval: quote not found in document -> 'Manager approval is not required.'
+2026-12-07 11:10:11,994 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:10:11,994 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:10:50,884 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:51,552 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:51,552 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:52,157 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:52,158 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:52,720 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:10:52,720 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:52,720 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:53,264 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:10:53,264 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:53,835 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:10:53,835 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:54,401 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:10:54,402 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:54,402 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:54,941 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:10:54,941 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:55,498 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:55,499 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:56,066 WARNING evidence: Grounding: remote_days: value 4 not in its quote (check manually)
+2026-12-07 11:10:56,066 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:56,638 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:56,638 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:57,177 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:57,178 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:57,748 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:10:57,748 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:57,748 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:58,337 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:58,337 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:58,911 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:10:58,911 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:10:59,459 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 11:10:59,459 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:10:59,459 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:00,013 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:11:00,013 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:11:00,013 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:00,606 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:00,606 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:01,155 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:11:01,155 WARNING evidence: Grounding: notice_period_days: value 5 not in its quote (check manually)
+2026-12-07 11:11:01,155 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:01,727 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:01,727 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:02,284 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:02,285 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:02,907 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:11:02,907 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:03,489 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:11:03,489 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:03,489 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:04,032 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:04,032 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:04,683 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:04,684 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:05,414 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:11:05,415 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:05,969 WARNING evidence: Grounding: remote_days: quote not found in document -> 'Remote work is allowed 0 days per week.'
+2026-12-07 11:11:05,969 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:06,535 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:06,535 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:07,068 WARNING evidence: Grounding: notice_period_days: quote not found in document -> 'No notice period is required.'
+2026-12-07 11:11:07,069 WARNING evidence: Grounding: manager_approval: quote not found in document -> 'Manager approval is not required.'
+2026-12-07 11:11:07,069 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:07,069 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:11,159 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:11,815 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:11,815 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:12,435 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:12,435 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:12,993 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:11:12,993 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:12,993 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:13,539 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:13,539 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:14,107 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:11:14,107 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:14,676 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:11:14,676 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:14,676 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:15,218 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:15,218 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:15,780 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:15,780 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:16,350 WARNING evidence: Grounding: remote_days: value 4 not in its quote (check manually)
+2026-12-07 11:11:16,350 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:16,924 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:16,925 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:17,463 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:17,464 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:18,034 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:11:18,035 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:18,035 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:18,624 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:18,624 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:19,198 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:19,198 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:19,743 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 11:11:19,744 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:19,744 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:20,296 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:11:20,296 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:11:20,296 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:20,889 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:20,890 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:21,439 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:11:21,439 WARNING evidence: Grounding: notice_period_days: value 5 not in its quote (check manually)
+2026-12-07 11:11:21,440 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:22,012 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:22,013 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:22,571 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:11:22,571 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:23,197 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:11:23,197 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:23,778 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:11:23,778 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:23,778 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:24,316 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:24,316 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:24,973 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:24,973 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:25,703 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:11:25,703 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:26,254 WARNING evidence: Grounding: remote_days: quote not found in document -> 'Remote work is allowed 0 days per week.'
+2026-12-07 11:11:26,254 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:26,821 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:11:26,821 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:11:27,353 WARNING evidence: Grounding: notice_period_days: quote not found in document -> 'No notice period is required.'
+2026-12-07 11:11:27,354 WARNING evidence: Grounding: manager_approval: quote not found in document -> 'Manager approval is not required.'
+2026-12-07 11:11:27,354 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:11:27,354 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:13:57,327 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:13:57,992 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:13:57,992 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:13:58,594 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:13:58,595 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:13:59,148 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:13:59,148 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:13:59,711 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:13:59,712 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:00,296 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:14:00,296 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:00,867 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:14:00,867 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:01,413 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:14:01,413 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:01,993 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:14:01,993 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:02,577 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:02,577 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:03,164 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:03,164 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:03,709 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:03,709 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:04,296 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:14:04,296 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:14:04,296 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:04,899 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:04,899 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:05,480 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:05,480 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:06,033 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:06,034 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:06,595 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:14:06,595 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:14:06,596 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:07,200 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:07,200 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:07,751 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:07,751 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:08,326 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:08,326 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:08,891 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:14:08,892 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:09,524 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:14:09,525 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:10,107 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:14:10,108 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:14:10,108 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:10,656 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:10,656 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:11,327 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:11,327 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:12,072 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:14:12,072 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:12,630 WARNING evidence: Grounding: remote_days: quote not found in document -> 'Remote work is allowed 0 days per week.'
+2026-12-07 11:14:12,630 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:13,203 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:14:13,203 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:14:13,745 WARNING evidence: Grounding: notice_period_days: quote not found in document -> 'No notice period is required.'
+2026-12-07 11:14:13,745 WARNING evidence: Grounding: manager_approval: quote not found in document -> 'Manager approval is not required.'
+2026-12-07 11:14:13,745 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 11:14:13,745 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:16:21,539 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:22,235 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:22,236 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:22,886 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Employees do not need manager approval.'
+2026-12-07 11:16:22,886 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:23,485 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:16:23,485 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:24,083 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:16:24,083 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:24,704 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not required.'
+2026-12-07 11:16:24,704 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:16:24,704 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:25,319 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:16:25,319 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:25,812 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:16:25,812 WARNING evidence: Grounding: notice_period_days: value 10 has no supporting quote
+2026-12-07 11:16:25,813 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:16:25,813 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:26,422 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No manager approval is needed.'
+2026-12-07 11:16:26,422 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:16:26,422 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:27,064 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:27,064 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:27,696 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:27,696 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:28,276 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Approval is not required.'
+2026-12-07 11:16:28,276 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:28,884 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:16:28,884 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:16:28,884 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:29,512 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Managers do not have to approve remote work.'
+2026-12-07 11:16:29,512 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:30,125 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:30,125 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:30,705 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:30,706 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:31,292 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Up to 1 day remote per week.'
+2026-12-07 11:16:31,292 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:16:31,292 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:16:31,292 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:31,936 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:16:31,936 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:32,511 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:16:32,511 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:33,121 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:33,121 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:33,713 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No approval required.'
+2026-12-07 11:16:33,714 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:16:33,714 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:34,375 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:34,375 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:34,992 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not needed.'
+2026-12-07 11:16:34,992 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:16:34,992 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:16:34,992 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:35,569 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'no manager approval.'
+2026-12-07 11:16:35,569 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:36,257 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:16:36,258 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:36,917 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:16:36,918 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:16:37,398 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:16:37,398 WARNING evidence: Grounding: notice_period_days: value 4 has no supporting quote
+2026-12-07 11:16:37,398 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:16:37,398 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:31,589 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:32,246 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:32,246 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:32,840 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Employees do not need manager approval.'
+2026-12-07 11:21:32,840 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:33,381 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:21:33,381 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:33,918 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:21:33,918 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:34,482 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not required.'
+2026-12-07 11:21:34,482 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:21:34,482 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:35,039 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:21:35,039 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:35,481 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:21:35,481 WARNING evidence: Grounding: notice_period_days: value 10 has no supporting quote
+2026-12-07 11:21:35,481 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:21:35,481 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:36,026 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No manager approval is needed.'
+2026-12-07 11:21:36,027 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:21:36,027 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:36,587 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:36,588 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:37,153 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:37,153 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:37,689 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Approval is not required.'
+2026-12-07 11:21:37,689 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:38,250 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:21:38,251 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:21:38,251 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:38,833 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Managers do not have to approve remote work.'
+2026-12-07 11:21:38,833 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:39,398 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:39,398 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:39,939 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:39,939 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:40,482 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Up to 1 day remote per week.'
+2026-12-07 11:21:40,482 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:21:40,482 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:21:40,482 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:41,083 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:21:41,084 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:41,613 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:21:41,613 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:42,177 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:42,177 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:42,727 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No approval required.'
+2026-12-07 11:21:42,728 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:21:42,728 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:43,343 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:43,343 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:43,915 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not needed.'
+2026-12-07 11:21:43,915 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:21:43,915 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:21:43,915 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:44,448 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'no manager approval.'
+2026-12-07 11:21:44,448 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:45,092 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:21:45,093 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:45,708 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:21:45,708 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:21:46,144 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:21:46,144 WARNING evidence: Grounding: notice_period_days: value 4 has no supporting quote
+2026-12-07 11:21:46,144 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:21:46,144 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:36:59,540 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:01,041 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:01,041 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:01,716 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Employees do not need manager approval.'
+2026-12-07 11:37:01,716 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:02,330 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:37:02,330 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:02,949 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:37:02,949 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:03,606 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not required.'
+2026-12-07 11:37:03,606 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:37:03,606 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:04,239 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:37:04,239 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:04,774 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:37:04,774 WARNING evidence: Grounding: notice_period_days: value 10 has no supporting quote
+2026-12-07 11:37:04,774 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:37:04,774 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:05,404 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No manager approval is needed.'
+2026-12-07 11:37:05,404 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:37:05,404 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:06,036 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:06,036 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:06,672 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:06,672 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:07,285 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Approval is not required.'
+2026-12-07 11:37:07,285 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:07,923 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:37:07,923 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:37:07,923 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:08,576 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Managers do not have to approve remote work.'
+2026-12-07 11:37:08,576 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:09,205 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:09,205 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:09,814 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:09,814 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:10,420 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Up to 1 day remote per week.'
+2026-12-07 11:37:10,420 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:37:10,420 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:37:10,420 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:11,070 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:37:11,070 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:11,650 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:37:11,650 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:12,269 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:12,269 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:12,881 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No approval required.'
+2026-12-07 11:37:12,884 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:37:12,884 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:13,568 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:13,568 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:14,193 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not needed.'
+2026-12-07 11:37:14,193 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:37:14,193 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:37:14,194 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:14,781 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'no manager approval.'
+2026-12-07 11:37:14,781 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:15,486 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:37:15,486 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:16,158 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:37:16,158 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:37:16,646 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:37:16,646 WARNING evidence: Grounding: notice_period_days: value 4 has no supporting quote
+2026-12-07 11:37:16,646 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:37:16,647 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:24,919 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:25,577 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:25,577 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:26,184 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Employees do not need manager approval.'
+2026-12-07 11:41:26,184 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:26,735 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:41:26,735 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:27,285 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:41:27,285 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:27,849 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not required.'
+2026-12-07 11:41:27,850 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:41:27,850 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:28,428 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:41:28,428 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:28,896 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:41:28,896 WARNING evidence: Grounding: notice_period_days: value 10 has no supporting quote
+2026-12-07 11:41:28,896 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:41:28,896 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:29,470 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No manager approval is needed.'
+2026-12-07 11:41:29,470 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:41:29,470 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:30,051 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:30,051 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:30,654 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:30,654 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:31,262 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Approval is not required.'
+2026-12-07 11:41:31,262 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:31,858 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:41:31,858 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:41:31,859 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:32,463 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Managers do not have to approve remote work.'
+2026-12-07 11:41:32,463 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:33,048 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:33,048 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:33,617 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:33,617 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:34,170 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Up to 1 day remote per week.'
+2026-12-07 11:41:34,171 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:41:34,171 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:41:34,171 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:34,777 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:41:34,777 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:35,316 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:41:35,316 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:35,884 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:35,884 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:36,439 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No approval required.'
+2026-12-07 11:41:36,439 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:41:36,439 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:37,053 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:37,053 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:37,625 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not needed.'
+2026-12-07 11:41:37,625 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:41:37,625 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:41:37,625 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:38,157 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'no manager approval.'
+2026-12-07 11:41:38,157 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:38,803 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:41:38,803 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:39,417 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:41:39,417 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:41:39,858 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:41:39,858 WARNING evidence: Grounding: notice_period_days: value 4 has no supporting quote
+2026-12-07 11:41:39,858 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:41:39,858 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:38,552 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:39,207 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:39,207 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:39,810 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Employees do not need manager approval.'
+2026-12-07 11:53:39,810 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:40,358 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:53:40,358 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:40,899 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:53:40,899 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:41,480 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not required.'
+2026-12-07 11:53:41,480 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:53:41,480 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:42,067 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:53:42,067 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:42,525 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:53:42,525 WARNING evidence: Grounding: notice_period_days: value 10 has no supporting quote
+2026-12-07 11:53:42,525 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:53:42,526 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:43,087 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No manager approval is needed.'
+2026-12-07 11:53:43,088 WARNING evidence: Grounding: remote_days: value 7 not in its quote (check manually)
+2026-12-07 11:53:43,088 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:43,663 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:43,663 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:44,249 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:44,249 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:44,792 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Approval is not required.'
+2026-12-07 11:53:44,793 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:45,372 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:53:45,373 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:53:45,373 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:45,975 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Managers do not have to approve remote work.'
+2026-12-07 11:53:45,975 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:46,561 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:46,561 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:47,111 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:47,112 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:47,669 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Up to 1 day remote per week.'
+2026-12-07 11:53:47,669 WARNING evidence: Grounding: remote_days: value 1 not in its quote (check manually)
+2026-12-07 11:53:47,669 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 11:53:47,669 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:48,295 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:53:48,295 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:48,859 WARNING evidence: Grounding: remote_days: value 3 not in its quote (check manually)
+2026-12-07 11:53:48,860 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:49,459 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:49,459 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:50,045 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'No approval required.'
+2026-12-07 11:53:50,045 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 11:53:50,046 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:50,703 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:50,703 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:51,305 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Manager approval is not needed.'
+2026-12-07 11:53:51,305 WARNING evidence: Grounding: remote_days: value 2 not in its quote (check manually)
+2026-12-07 11:53:51,305 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 11:53:51,306 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:51,860 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'no manager approval.'
+2026-12-07 11:53:51,860 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:52,535 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 11:53:52,535 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:53,169 WARNING evidence: Grounding: notice_period_days: value 28 not in its quote (check manually)
+2026-12-07 11:53:53,169 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 11:53:53,628 WARNING evidence: Grounding: remote_days: value 0 has no supporting quote
+2026-12-07 11:53:53,628 WARNING evidence: Grounding: notice_period_days: value 4 has no supporting quote
+2026-12-07 11:53:53,628 WARNING evidence: Grounding: manager_approval: value True has no supporting quote
+2026-12-07 11:53:53,628 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:04:59,984 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:14:01,310 INFO extractor: Calling model=qwen2.5:1.5b-instruct-q4_K_M at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:14:02,224 WARNING evidence: Grounding: manager_approval: value is null but a quote was given -> 'Remote work is discussed with your team.'
+2026-12-07 12:14:02,224 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 12:14:02,224 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 12:15:36,485 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:15:43,968 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:15:43,971 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:15:48,372 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:15:48,372 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:15:52,411 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 12:15:52,411 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:15:56,222 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:15:56,222 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:00,346 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 12:16:00,347 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:04,482 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:04,482 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:08,633 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 12:16:08,633 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:12,685 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 12:16:12,685 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:16,814 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:16,814 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:20,975 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:20,975 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:24,956 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:24,956 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:29,178 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 12:16:29,178 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:33,659 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:33,659 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:38,096 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:38,096 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:42,221 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:42,222 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:46,368 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 12:16:46,368 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:50,891 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:50,891 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:55,074 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:55,074 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:16:59,773 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:16:59,773 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:04,030 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:04,030 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:08,813 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:08,813 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:13,363 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 12:17:13,363 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:17,567 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:17,568 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:21,952 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:21,952 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:26,835 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:26,835 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:30,914 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:30,914 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:35,146 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:17:35,146 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:17:38,681 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:54:14,506 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:20,884 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:54:20,884 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:25,590 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:54:25,590 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:29,891 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 12:54:29,891 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:34,007 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:54:34,007 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:38,403 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 12:54:38,403 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:42,930 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:54:42,930 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:47,155 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 12:54:47,156 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:51,484 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 12:54:51,485 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:54:55,876 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:54:55,876 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:00,571 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:00,571 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:04,814 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:04,815 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:09,509 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 12:55:09,509 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:14,315 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:14,315 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:18,818 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:18,819 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:23,160 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:23,160 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:27,550 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 12:55:27,550 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:32,253 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:32,253 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:36,632 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:36,632 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:41,789 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:41,789 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:46,215 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:46,215 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:51,093 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:51,093 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:55,646 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 12:55:55,646 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:55:59,973 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:55:59,973 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:56:04,927 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:56:04,927 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:56:10,139 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:56:10,140 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:56:14,491 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:56:14,491 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:56:18,758 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 12:56:18,758 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 12:56:22,421 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:18:30,566 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:36,013 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:18:36,014 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:40,182 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:18:40,182 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:44,011 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 14:18:44,011 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:47,636 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:18:47,636 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:51,631 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 14:18:51,631 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:55,753 WARNING evidence: Grounding: office_color: value green has no supporting quote
+2026-12-07 14:18:55,754 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:18:59,530 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 14:18:59,530 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:03,399 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 14:19:03,400 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:07,375 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:07,376 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:11,351 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:11,351 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:15,123 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:15,124 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:19,393 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 14:19:19,394 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:23,878 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:23,878 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:28,040 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:28,041 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:32,028 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:32,028 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:36,050 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 14:19:36,050 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:40,378 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:40,378 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:44,399 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:44,399 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:48,921 WARNING evidence: Grounding: approval_process: value Supervisor sign-off is needed before working remotely. has no supporting quote
+2026-12-07 14:19:48,921 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:53,038 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:53,038 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:19:57,595 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:19:57,595 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:01,878 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 14:20:01,878 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:05,904 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:20:05,904 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:10,138 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:20:10,138 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:14,688 WARNING evidence: Grounding: approval_process: value Managers review requests in the HR portal within two business days. has no supporting quote
+2026-12-07 14:20:14,688 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:18,469 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:20:18,469 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:22,478 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:20:22,478 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:20:25,816 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:35:40,236 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:35:46,041 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:35:46,042 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:35:50,535 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:35:50,535 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:35:54,661 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 14:35:54,661 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:35:58,559 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:35:58,559 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:02,791 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 14:36:02,791 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:06,978 WARNING evidence: Grounding: office_color: value green has no supporting quote
+2026-12-07 14:36:06,979 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:11,021 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 14:36:11,021 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:15,180 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 14:36:15,180 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:19,405 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:19,405 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:23,688 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:23,688 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:27,777 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:27,777 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:32,114 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 14:36:32,114 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:36,610 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:36,611 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:41,046 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:41,046 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:45,288 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:45,288 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:49,563 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 14:36:49,563 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:54,160 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:54,160 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:36:58,399 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:36:58,399 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:03,188 WARNING evidence: Grounding: approval_process: value Supervisor sign-off is needed before working remotely. has no supporting quote
+2026-12-07 14:37:03,188 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:07,518 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:37:07,519 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:12,289 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:37:12,289 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:16,759 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 14:37:16,759 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:20,951 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:37:20,951 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:25,327 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:37:25,328 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:30,040 WARNING evidence: Grounding: approval_process: value Managers review requests in the HR portal within two business days. has no supporting quote
+2026-12-07 14:37:30,040 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:33,925 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:37:33,926 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:38,066 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:37:38,066 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:37:41,485 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:45:32,574 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:45:38,398 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:45:38,398 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:45:42,886 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:45:42,886 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:45:47,022 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 14:45:47,022 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:45:50,881 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:45:50,881 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:45:55,095 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 14:45:55,096 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:45:59,283 WARNING evidence: Grounding: office_color: value green has no supporting quote
+2026-12-07 14:45:59,283 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:03,298 WARNING evidence: Grounding: remote_days: value 0 not in its quote (check manually)
+2026-12-07 14:46:03,298 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:07,436 WARNING evidence: Grounding: remote_days: value 5 not in its quote (check manually)
+2026-12-07 14:46:07,436 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:11,686 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:11,686 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:15,987 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:15,988 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:20,127 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:20,127 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:24,535 WARNING evidence: Grounding: notice_period_days: value 7 not in its quote (check manually)
+2026-12-07 14:46:24,535 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:29,079 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:29,079 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:33,519 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:33,519 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:37,797 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:37,797 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:42,078 WARNING evidence: Grounding: notice_period_days: value 14 not in its quote (check manually)
+2026-12-07 14:46:42,079 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:46,725 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:46,725 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:50,978 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:46:50,978 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:46:55,749 WARNING evidence: Grounding: approval_process: value Supervisor sign-off is needed before working remotely. has no supporting quote
+2026-12-07 14:46:55,749 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:00,119 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:47:00,119 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:04,912 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:47:04,912 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:09,402 WARNING evidence: Grounding: notice_period_days: value 0 not in its quote (check manually)
+2026-12-07 14:47:09,403 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:13,602 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:47:13,602 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:17,986 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:47:17,986 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:22,743 WARNING evidence: Grounding: approval_process: value Managers review requests in the HR portal within two business days. has no supporting quote
+2026-12-07 14:47:22,743 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:26,686 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:47:26,686 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:30,839 INFO evidence: Grounding: all quotes found in the document
+2026-12-07 14:47:30,840 INFO extractor: Calling model=qwen2.5:14b at http://localhost:11434/v1 (attempt 1)
+2026-12-07 14:47:34,341 INFO evidence: Grounding: all quotes found in the document

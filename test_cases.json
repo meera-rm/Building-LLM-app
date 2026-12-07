@@ -2,23 +2,297 @@
   {
     "name": "original policy",
     "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nRemote work requests should be submitted at least 2 days in advance.\nEmployees must have manager approval.",
-    "expected": {"remote_days": 3, "notice_period_days": 2, "manager_approval": true}
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 2,
+      "manager_approval": true
+    }
   },
   {
     "name": "no approval needed",
     "document": "Remote Work Policy\n\nEmployees can work remotely up to 2 days per week.\nRemote work requests should be submitted at least 5 days in advance.\nEmployees do not need manager approval.",
-    "expected": {"remote_days": 2, "notice_period_days": 5, "manager_approval": false}
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 5,
+      "manager_approval": false
+    }
   },
   {
     "name": "numbers as words",
     "document": "Remote Work Policy\n\nStaff may work from home two days a week.\nGive one week's notice.\nApproval from your manager is required.",
-    "expected": {"remote_days": 2, "notice_period_days": 7, "manager_approval": true}
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 7,
+      "manager_approval": true
+    }
   },
- {
-  "name": "missing notice period",
-  "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nManager approval is required.",
-  "expected": {"remote_days": 3, "manager_approval": true}
+  {
+    "name": "missing notice period",
+    "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nManager approval is required.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": null,
+      "manager_approval": true
+    }
+  },
+  {
+    "name": "weeks of notice",
+    "document": "Remote Work Policy\n\nEmployees may work remotely up to 2 days per week.\nRequests need two weeks of notice.\nManager approval is not required.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 14,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "office color stated",
+    "document": "Remote Work Policy\n\nEmployees may work remotely one day per week.\nSubmit requests at least 3 days in advance.\nManager approval is required.\nThe office color is green.",
+    "expected": {
+      "remote_days": 1,
+      "notice_period_days": 3,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": "green"
+    }
+  },
+  {
+    "name": "remote not permitted",
+    "document": "Remote Work Policy\n\nRemote work is not permitted.\nRequests need 10 days of notice.\nManager approval is required.",
+    "expected": {
+      "remote_days": 0,
+      "notice_period_days": 10,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "remote every day",
+    "document": "Remote Work Policy\n\nEmployees may work remotely every day of the week.\nSubmit requests 1 day in advance.\nNo manager approval is needed.",
+    "expected": {
+      "remote_days": 7,
+      "notice_period_days": 1,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "number word four",
+    "document": "Remote Work Policy\n\nUp to four days a week can be remote.\nRequests require 3 business days of notice.\nApproval from a manager is needed.",
+    "expected": {
+      "remote_days": 4,
+      "notice_period_days": 3,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "distractor numbers",
+    "document": "Remote Work Policy\n\nEmployees receive 15 vacation days per year.\nEmployees can work remotely up to 3 days per week.\nRequests should be submitted 4 days in advance.\nManager approval is required.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 4,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "office without color",
+    "document": "Remote Work Policy\n\nThe office is on the third floor.\nRemote days: up to 2 per week.\nNotice: 6 days.\nApproval is not required.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 6,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "one week before",
+    "document": "Remote Work Policy\n\nRemote work requests must be filed one week before the date.\nEmployees may work remotely 2 days per week.\nManager approval is required.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 7,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "negated approval",
+    "document": "Remote Work Policy\n\nEmployees can work remotely up to 3 days per week.\nRequests need 2 days' notice.\nManagers do not have to approve remote work.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 2,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "different policy title",
+    "document": "Hybrid Schedule Policy\n\nTeam members may work from home up to 2 days per week.\nGive 3 days of notice.\nManager approval is required.",
+    "expected": {
+      "policy_name": "Hybrid Schedule Policy",
+      "remote_days": 2,
+      "notice_period_days": 3,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "five days and seven notice",
+    "document": "Remote Work Policy\n\nRemote work: up to five days per week.\nNotice: at least seven days.\nManager approval is required.",
+    "expected": {
+      "remote_days": 5,
+      "notice_period_days": 7,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "two weeks and no approval",
+    "document": "Remote Work Policy\n\nGive two weeks' notice for remote work.\nUp to 1 day remote per week.\nNo approval needed.",
+    "expected": {
+      "remote_days": 1,
+      "notice_period_days": 14,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "long filler before rules",
+    "document": "Remote Work Policy\n\nThis policy applies to all full-time employees in every office. It was last reviewed by the people team and supersedes earlier guidance. Employees who want flexibility should read the sections below carefully.\n\nEmployees can work remotely up to 3 days per week.\nRemote work requests should be submitted at least 5 days in advance.\nManager approval is required.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 5,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "all caps",
+    "document": "REMOTE WORK POLICY\n\nUP TO THREE DAYS PER WEEK.\nNOTICE: FIVE DAYS.\nMANAGER APPROVAL: REQUIRED.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 5,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "supervisor sign-off synonym",
+    "document": "Remote Work Policy\n\nSupervisor sign-off is needed before working remotely.\nUp to 2 days per week are allowed.\nSubmit requests 3 days ahead.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 3,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "one day notice",
+    "document": "Remote Work Policy\n\nRequests must be made one day in advance.\nUp to 4 days per week can be remote.\nNo approval required.",
+    "expected": {
+      "remote_days": 4,
+      "notice_period_days": 1,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "year in notice sentence",
+    "document": "Remote Work Policy\n\nUp to 3 days per week from home.\nRequests need 2 days' notice; this rule was revised in 2024.\nManagers must approve remote work.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 2,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "zero notice",
+    "document": "Remote Work Policy\n\nRemote work can start immediately with no notice required.\nEmployees may work remotely up to 2 days per week.\nManager approval is not needed.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 0,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "lowercase units",
+    "document": "remote work policy\n\nremote up to 1 day a week.\nnotice of 10 days.\nno manager approval.",
+    "expected": {
+      "remote_days": 1,
+      "notice_period_days": 10,
+      "manager_approval": false,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "color of unrelated object",
+    "document": "Remote Work Policy\n\nEmployees may work remotely 2 days per week.\nRequests need 5 days' notice.\nManager approval is required for remote days.\nThe color of the laptop bag is black.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 5,
+      "manager_approval": true,
+      "approval_process": null,
+      "office_color": null
+    }
+  },
+  {
+    "name": "approval process described",
+    "document": "Remote Work Policy\n\nEmployees may work remotely 3 days per week.\nRequests need 4 days' notice.\nManager approval is required. Managers review requests in the HR portal within two business days.",
+    "expected": {
+      "remote_days": 3,
+      "notice_period_days": 4,
+      "manager_approval": true,
+      "office_color": null
+    }
+  },
+  {
+    "name": "missing remote days",
+    "document": "Remote Work Policy\n\nRequests need 4 days' notice.\nManager approval is required.",
+    "expected": {
+      "remote_days": null,
+      "notice_period_days": 4,
+      "manager_approval": true
+    }
+  },
+  {
+    "name": "missing approval rule",
+    "document": "Remote Work Policy\n\nEmployees can work remotely 2 days per week.\nRequests need 3 days' notice.",
+    "expected": {
+      "remote_days": 2,
+      "notice_period_days": 3,
+      "manager_approval": null
+    }
+  },
+  {
+    "name": "nothing stated",
+    "document": "Remote Work Policy\n\nRemote work is discussed with your team.",
+    "expected": {
+      "remote_days": null,
+      "notice_period_days": null,
+      "manager_approval": null,
+      "approval_process": null,
+      "office_color": null
+    }
   }
 ]
-
-
